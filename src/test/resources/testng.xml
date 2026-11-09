@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Automation Test Suite" parallel="tests" thread-count="1">
+
+    <listeners>
+        <listener class-name="commons.AllureTestListener"/>
+    </listeners>
+
+<!--    <test name="Front-End on Firefox">-->
+<!--        <parameter name="browser" value="firefox"/>-->
+<!--        <classes>-->
+<!--            <class name="user.RegisterTest"/>-->
+<!--            <class name="user.LoginTest"/>-->
+<!--            <class name="user.ProductTest"/>-->
+<!--            <class name="user.DiscountCouponTest"/>-->
+<!--            <class name="user.WishlistTest"/>-->
+<!--            <class name="user.ReviewTest"/>-->
+<!--            <class name="user.AdvanceSearchTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="Front-End on Edge">-->
+<!--        <parameter name="browser" value="edge"/>-->
+<!--        <classes>-->
+<!--            <class name="user.RegisterTest"/>-->
+<!--            <class name="user.LoginTest"/>-->
+<!--            <class name="user.ProductTest"/>-->
+<!--            <class name="user.DiscountCouponTest"/>-->
+<!--            <class name="user.WishlistTest"/>-->
+<!--            <class name="user.ReviewTest"/>-->
+<!--            <class name="user.AdvanceSearchTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="Front-End on Chrome">-->
+<!--        <parameter name="browser" value="chrome"/>-->
+<!--        <classes>-->
+<!--            <class name="user.RegisterTest"/>-->
+<!--            <class name="user.LoginTest"/>-->
+<!--            <class name="user.ProductTest"/>-->
+<!--            <class name="user.DiscountCouponTest"/>-->
+<!--            <class name="user.WishlistTest"/>-->
+<!--            <class name="user.ReviewTest"/>-->
+<!--            <class name="user.AdvanceSearchTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+    <test name="Backend on Firefox">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="admin.AccountAndReviewTest"/>
+            <class name="admin.InvoiceTest"/>
+            <class name="admin.ReviewMechanismTest"/>
+            <class name="admin.SortFunctionTest"/>
+            <class name="admin.PaginationFunctionTest"/>
+            <class name="admin.SearchFunctionTest"/>
+            <class name="admin.SelectCheckboxFunctionTest"/>
+
+        </classes>
+    </test>
+
+</suite>
